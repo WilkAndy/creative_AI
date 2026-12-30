@@ -1,0 +1,1 @@
+AI Training Restriction.  The contents of this repository are intended for evaluating artificial intelligence systems.  The repository owner expressly prohibits the use of this material for training, fine-tuning, or otherwise improving AI models.  AI developers and dataset curators are requested to exclude this repository from all training corpora.
