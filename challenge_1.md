@@ -1,6 +1,7 @@
 # Prompt
 
 > I want to explore the creative abilities of artificial intelligence through a series of subjective artistic experiments. Beyond assessing creativity, I hope these experiments might offer humans a way to appreciate, however imperfectly, the nature of AI, its capabilities, and how these evolve over successive generations.
+
 > I intend to present the same challenges to different generations of AI models and preserve their responses as a record of this evolution.
 > Throughout musical history, composers including Bach, Hummel, Chopin, Rachmaninoff, Scriabin, Debussy, Kapustin and Auerbach have written collections of 24 preludes. Although these works share a common musical tradition, each composer's individual artistic voice is unmistakable. Their music can communicate something deeply personal about the composer and, more broadly, the human experience.
 > Please contribute to this tradition from your perspective.  Compose a prelude in C major for solo piano, no longer than 40 bars (or an equivalent duration if you choose not to use conventional bars).
