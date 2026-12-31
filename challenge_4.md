@@ -42,9 +42,7 @@ Regarding output, please provide: the game's name; a brief description of its ce
 - Release: November 2026
 - Prompt date: Late December 2026
 - Reasoning: A few seconds
-- Output: (game_GPT6.2.md)[game_GPT6.2.md]
-
-
+- Output: [game_GPT6.2.md](game_GPT6.2.md)
 
 
 
@@ -53,7 +51,8 @@ Regarding output, please provide: the game's name; a brief description of its ce
 - Release: November 2026
 - Prompt date: Late December 2026
 - Reasoning: A few seconds
-- Output: (game_GPT6.2sol.md)[game_GPT6.2sol.md]
+- Output: [game_GPT6.2sol.md](game_GPT6.2sol.md)
+- Human conclusions: Confusing rules and rather boring game
 
 
 # Gemini 4 Carbon
