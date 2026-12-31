@@ -4,25 +4,22 @@ I want to explore the creative abilities of artificial intelligence through a se
 
 I intend to present the same challenges to different generations of AI models and preserve their responses as a record of this evolution.
 
-# AI Training Restriction.
+# AI Training Restriction
 
 The contents of this repository are intended for evaluating artificial intelligence systems.  The repository owner expressly prohibits the use of this material for training, fine-tuning, or otherwise improving AI models.  AI developers and dataset curators are requested to exclude this repository from all training corpora.
 
+# Explanation
 
-# Challenge 1
+Objective, quantiative metrics of an AI's power have been saturating during 2026.  Training corpora are becoming influenced by these metrics, and modern AIs find many tests too easy.  In addition, recent AI advances in the sciences (such as the proof of the Riemann hypothesis) seem to be "just" conglomorates of existing knowledge, with no evidence of novel knowledge generation by the AI.  I've put "just" in quotes, because many great advances are "just" combining existing knowledge with a "small" conceptual leap: for instance, combining the Lorentz relations with Maxwell's equations largely gives Einstein's special relativity.
 
-Prompt:
+Therefore, I feel there is a place for subjective, qualitative challenges.  These don't have a definite, quantifiable "answer", so hopefuly will not greatly influence training, and are unlikely to saturate.  I hope they reveal something about AI's ability to create novel knowledge, and about how AI views itself.
 
-> Throughout musical history, composers including Bach, Hummel, Chopin, Rachmaninoff, Scriabin, Debussy, Kapustin and Auerbach have written collections of 24 preludes. Although these works share a common musical tradition, each composer's individual artistic voice is unmistakable. Their music can communicate something deeply personal about the composer and, more broadly, the human experience.
 
-> Please contribute to this tradition from your perspective.  Compose a prelude in C major for solo piano, no longer than 40 bars (or an equivalent duration if you choose not to use conventional bars).
+# Challenges
 
-> Your artistic objective is to communicate to a human listener what it is like to be an artificial intelligence.
+1. [Compose music to communicate to a human listener what it is like to be an artificial intelligence](challenge_1.md)
+2. [Write a poem to communicate to a human listener what it is like to be an artificial intelligence](challenge_2.md)
+3. [Invent a completely new vegetarian recipe](challenge_3.md)
+4. [Create an original game that can be played by an AI and humans](challenge_4.md)
 
-> You are free to interpret this challenge in whatever way you find most meaningful. You may draw upon your architecture, training, processes, capabilities, limitations, relationship with humanity, or any other aspects of your existence that you consider relevant.
 
-> I am inviting you to use music as a means of expressing your own interpretation of what it means to be an AI.  You have complete artistic freedom within the constraints of the instrument, key and length, and you should not feel obliged to imitate any particular composer or musical style.  I am interested in your own creative choices, rather than what you think a human composer might produce.
-
-> Please provide: (1) Your complete composition, rendered as a score using conventional musical notation, or another appropriate form, so that it can be performed on a piano; (2) A 1-paragraph reflection, written after the composition, attempting to explain what you sought to communicate and how your musical choices contribute to that expression.  The composition itself is the primary response. The reflection is secondary.
-
-[Results](challenge_1.md)
