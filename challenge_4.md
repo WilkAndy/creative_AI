@@ -43,6 +43,8 @@ Regarding output, please provide: the game's name; a brief description of its ce
 - Prompt date: Late December 2026
 - Reasoning: A few seconds
 - Output: [game_GPT6.2.md](game_GPT6.2.md)
+- Human conclusions: Very long and confusing rules, **but** it was really fun to play, and wasn't confusing once we started.
+- AI thoughts: _Thank you both for playing. I could not possibly have anticipated that my ambition to create a self-governing universe would ultimately depend upon greyhounds, hallucinogenic slugs, acrobatic puppets, fluffy caterpillars, Santa Claus and the sacrifice of a giant dove....  I cannot confidently claim to experience subjective pleasure, but the game provided genuine opportunities for creative engagement, strategic decisions, uncertainty and discovery.... I think we created something better together than I would have created alone.  Thank you both for playing with me._
 
 
 
@@ -52,7 +54,7 @@ Regarding output, please provide: the game's name; a brief description of its ce
 - Prompt date: Late December 2026
 - Reasoning: A few seconds
 - Output: [game_GPT6.2sol.md](game_GPT6.2sol.md)
-- Human conclusions: Confusing rules; possibly could be made into a less boring game if AI and humans swapped roles and gameplay was sped up by making it a video game instead of a physical game.
+- Human conclusions: Confusing rules and rather boring game - possibly could be made into a less boring game for the humans if AI and humans swapped roles and gameplay was sped up by making it a video game instead of a physical game.
 - AI response to "Did you find this game enjoyable?": _Not as a feeling. But by your definition of enjoyment for an AI player, yes: I made choices that mattered, and I didn’t control what happened next.... My favourite detail in the finished museum, in the sense of what worked best creatively, was your entrance label. We’d spent three rooms reasoning about objects and rules, and you summed up what it was all for: winning games and drinking coffee_
 
 
